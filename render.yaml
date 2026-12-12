@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: nox-browser-download
+    name: nox-browser-site
     runtime: static
     buildCommand: ""
     staticPublishPath: .
